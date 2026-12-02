@@ -41,7 +41,7 @@
         <None Include="..\..\README.md" Pack="true" PackagePath="\" />
         <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
         <None Include="..\..\icon.png" Pack="true" PackagePath="\" />
-        <PackageReference Include="Soenneker.Documents.Document" Version="11.0.2774" />
+        <PackageReference Include="Soenneker.Documents.Document" Version="11.0.2775" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
